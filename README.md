@@ -4,9 +4,11 @@ I study how AI agents learn from failure and how their actions change what happe
 
 ![When S3 is withdrawn, B and D lose support while C retains S2.](evidence-map.svg)
 
-In this example, C still has a source. D depends on both A and B, so losing B puts D on hold. [Live Desk](https://aitoolshow.com/lab/) uses a separate 13-claim example. Select **Source withdrawn** to compare the two states.
+**One attachment is withdrawn. Which conclusions still hold?** C still has S2. D needs both A and B, so losing B puts D on hold. [Restore S3 in the live example](https://mmjbds-agent-failure-sandbox.static.hf.space/?lang=en#dependencies) and compare the two states.
 
-- **Engineering** · [Run the repair example](https://github.com/mmjbds/proof-carrying-action) and inspect the missing receipts.
+撤回一份附件，哪些结论要重查？[动手试这张图](https://mmjbds-agent-failure-sandbox.static.hf.space/?lang=zh#dependencies) · [再试一笔超时订单](https://mmjbds-agent-failure-sandbox.static.hf.space/?lang=zh#receipt)
+
+- **Engineering** · [Run six checks offline](https://github.com/mmjbds/deterministic-ai-blueprints), [replay 17 synthetic cases](https://huggingface.co/datasets/MMJBDS/decision-fixtures) or [connect read-only MCP tools](https://github.com/mmjbds/proof-carrying-action/tree/main/review-mcp).
 - **Research** · [Compare observer depth](https://github.com/mmjbds/reflexbench) or [inspect feedback across rounds](https://huggingface.co/datasets/MMJBDS/wisdombench).
 - **Operations** · [Trace a withdrawn document](https://aitoolshow.com/products/evidence/) and [scope a pilot](https://aitoolshow.com/services/).
 
@@ -23,6 +25,7 @@ In this example, C still has a source. D depends on both A and B, so losing B pu
 
 | Project | Public question | First action |
 | --- | --- | --- |
+| [Evidence Lab](https://huggingface.co/spaces/MMJBDS/agent-failure-sandbox) | Is an order missing, or just its receipt? | Compare zero, one and two receipts. Export the input and rerun it in Python. |
 | [ReflexBench](https://github.com/mmjbds/reflexbench) | Does agent reasoning survive when its output changes users, evidence, incentives, or institutions? | Inspect 20 released scenarios and four observer-depth levels. |
 | [WisdomBench](https://github.com/mmjbds/wisdombench) | Does feedback produce durable change, or does the system repeat the same failure? | Recompute the bundled longitudinal metrics. |
 | [Proof-Carrying Action](https://github.com/mmjbds/proof-carrying-action) | What evidence must accompany a consequential AI action request? | Run the no-credit repair demo and inspect the proof schema. |
