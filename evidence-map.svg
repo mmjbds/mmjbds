@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 360" role="img" aria-labelledby="title desc">
+<title id="title">One attachment withdrawn. Two claims to revisit.</title>
+<desc id="desc">A retains S1. B loses S3. C can use either S2 or S3. D needs A and B, and loses B.</desc>
+<rect width="940" height="360" fill="#102e30"/>
+<g font-family="Arial, sans-serif" fill="#eff9f3">
+<text x="36" y="54" font-weight="bold" font-size="32">One attachment withdrawn. Two claims to revisit.</text>
+<g font-size="18" fill="#bdd7ce"><text x="36" y="100">SOURCES</text><text x="356" y="100">CLAIMS</text><text x="686" y="100">DECISION</text></g>
+<g fill="none" stroke="#72dcc2" stroke-width="3">
+<path d="M182 145H356 M182 215C269 215 269 285 356 285 M550 145H620V201H686"/>
+<path stroke="#ffb885" stroke-dasharray="7 6" d="M182 285C269 285 269 215 356 215 M182 285H356 M550 215H620V231H686"/>
+</g>
+<g font-size="23" fill="#99f1d6"><text x="36" y="153">S1   active</text><text x="36" y="223">S2   active</text><text x="370" y="153">A   supported</text><text x="370" y="293">C   retains S2</text></g>
+<g fill="#ffb885" font-size="23"><text x="36" y="293">S3   removed</text><text x="370" y="223">B   lost S3</text><text x="704" y="209">D   on hold</text><text x="704" y="239">needs A and B</text></g>
+<text x="36" y="338" fill="#bdd7ce" font-size="17">EVIDENCE LAB    /    02     ·     Synthetic example     /     Solid: active     /     Dashed: withdrawn or unsupported</text>
+</g></svg>
